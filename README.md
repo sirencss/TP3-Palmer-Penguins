@@ -1,38 +1,33 @@
-# 🚨 Disaster Alert — NLP with Disaster Tweets
+# TP3 – Palmer Penguins: body mass by species and sex
 
-Mini project — Souici Syrine — Mohamed Khider University, Biskra
+**Student:** Souici Syrine
+**University:** Mohamed Khider University – Biskra
+**Module:** Foundations of Data Science
 
-The app reads a tweet and predicts whether it is about a **real disaster** or not.
-It compares 4 machine learning algorithms and has a graphical interface (Streamlit).
+## Project question
+Is the average body mass (g) different between the 3 penguin species?
+Secondary questions: are males heavier than females? Are longer flippers linked to heavier penguins?
 
-Dataset: [Kaggle — Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/)
+## Files in this repository
+| File | Content |
+|---|---|
+| `TP3_Souici_Syrine.ipynb` | Google Colab notebook (steps 1 to 9, runs with Runtime → Run all) |
+| `TP3_Souici_Syrine_report.pdf` | Mini report (PDF) |
+| `data_dictionary.csv` | Data dictionary |
+| `LICENSE` | License (CC0 1.0) |
 
-## Features
-- Text cleaning + TF-IDF
-- Comparison of 4 algorithms: Naive Bayes, Logistic Regression, SVM, Random Forest
-- **Check a tweet**: verdict, confidence and the words that decided (highlighted)
-- **Model comparison**: scores, bar chart, confusion matrix
-- **Live alert feed**: tweets arrive one by one, an alert is raised on each disaster
-- **Check a file**: predict a whole CSV of tweets and download the results
+## Main results
+- Gentoos are the heaviest species: 5,076 g on average, against 3,701 g (Adelie) and 3,733 g (Chinstrap).
+- Males are heavier than females in every species (on average 4,546 g vs 3,862 g).
+- Flipper length and body mass are strongly correlated (r = 0.87).
+
+## Dataset, source and license
+- **Dataset:** Palmer Penguins, 344 penguins, 7 columns
+- **Data file:** https://raw.githubusercontent.com/mwaskom/seaborn-data/master/penguins.csv
+- **Collected by:** Dr. Kristen Gorman and the Palmer Station LTER, Antarctica (2007–2009)
+- **Package:** Horst A.M., Hill A.P., Gorman K.B. (2020). palmerpenguins. https://allisonhorst.github.io/palmerpenguins/
+- **Article:** Gorman K.B., Williams T.D., Fraser W.R. (2014). PLoS ONE 9(3): e90081.
+- **Data license:** CC0 ("No Rights Reserved") – https://cran.r-project.org/package=palmerpenguins
 
 ## How to run
-1. Download `train.csv` from the Kaggle page and put it in the `data` folder.
-2. Install the libraries:
-   ```
-   pip install -r requirements.txt
-   ```
-3. Train the models (once):
-   ```
-   python train_models.py
-   ```
-4. Start the app:
-   ```
-   streamlit run app.py
-   ```
-
-## Files
-| File | Role |
-|---|---|
-| `text_cleaning.py` | cleans the tweets |
-| `train_models.py` | trains and compares the 4 algorithms, saves the models and charts |
-| `app.py` | the graphical interface |
+Open `TP3_Souici_Syrine.ipynb` in Google Colab and click **Runtime → Run all**. The data is loaded from the URL above, so no file upload is needed.
