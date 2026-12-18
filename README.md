@@ -31,5 +31,5 @@ Secondary questions: are males heavier than females? Are longer flippers linked 
 - **Article:** Gorman K.B., Williams T.D., Fraser W.R. (2014). PLoS ONE 9(3): e90081.
 - **Data license:** CC0 ("No Rights Reserved") – https://cran.r-project.org/package=palmerpenguins
 
-## How to run
-Open `TP3_Souici_Syrine.ipynb` in Google Colab and click **Runtime → Run all**. The data is loaded from the URL above, so no file upload is needed.
+## To run
+Open `TP3_Souici_Syrine.ipynb` in Google Colab and click **Run all**. The data is loaded from the URL above, so no file upload is needed.
