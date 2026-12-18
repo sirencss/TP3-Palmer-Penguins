@@ -1,0 +1,8 @@
+Variable,Description,Type,Unit,Values,Usefulness,Missing (%)
+species,Penguin species,Categorical nominal,-,"Adelie, Chinstrap, Gentoo",Useful,0.0
+island,Island where it was seen,Categorical nominal,-,"Biscoe, Dream, Torgersen",To watch,0.0
+bill_length_mm,Bill length,Numeric continuous,mm,32.1 - 59.6,To watch,0.6
+bill_depth_mm,Bill depth,Numeric continuous,mm,13.1 - 21.5,To watch,0.6
+flipper_length_mm,Flipper length,Numeric discrete,mm,172 - 231,Useful,0.6
+body_mass_g,Body mass,Numeric continuous,g,2700 - 6300,Useful,0.6
+sex,Sex,Categorical nominal,-,"Male, Female",Useful,3.2
