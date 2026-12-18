@@ -1,7 +1,9 @@
 # TP3 – Palmer Penguins: body mass by species and sex
 
 **Student:** Souici Syrine
+
 **University:** Mohamed Khider University – Biskra
+
 **Module:** Foundations of Data Science
 
 ## Project question
